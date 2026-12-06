@@ -1,0 +1,6 @@
+{
+  "name": "Imposter — Party Game de Deducción Social",
+  "description": "Juego de fiesta Cyber-Arcade de misterio y engaño (Presencial Pass & Play y Sala Online Multijugador) con escáner biométrico de rol. Descarga Imposter v2.1.0.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
